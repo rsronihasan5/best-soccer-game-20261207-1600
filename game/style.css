@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0c171f; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f5f0dc;
+  display: flex;
+  justify-content: center;
+}
+main { padding: 12px; text-align: center; }
+canvas {
+  display: block;
+  max-width: min(1280px, 96vw);
+  height: auto;
+  border: 2px solid #22303c;
+  border-radius: 8px;
+  background: #2f9e44;
+}
+.help {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #9fb6c0;
+}
